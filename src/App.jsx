@@ -3,8 +3,10 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 
-function App() {
-  const [count, setCount] = useState(0)
+function App({
+  startingCount = 5
+}) {
+  const [count, setCount] = useState(startingCount)
 
   return (
     <>
